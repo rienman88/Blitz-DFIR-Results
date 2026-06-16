@@ -1,0 +1,771 @@
+{
+  "analysis_gaps": [
+    {
+      "impact": "1 expected units were not observed",
+      "metadata": {
+        "expected": 1,
+        "observed": 0
+      },
+      "reason": "partial extraction",
+      "severity": "MEDIUM",
+      "source": "EVTX"
+    },
+    {
+      "impact": "1 expected units were not observed",
+      "metadata": {
+        "expected": 1,
+        "observed": 0
+      },
+      "reason": "partial extraction",
+      "severity": "MEDIUM",
+      "source": "Registry"
+    },
+    {
+      "impact": "1 expected units were not observed",
+      "metadata": {
+        "expected": 1,
+        "observed": 0
+      },
+      "reason": "partial extraction",
+      "severity": "MEDIUM",
+      "source": "SRUM"
+    },
+    {
+      "impact": "1 expected units were not observed",
+      "metadata": {
+        "expected": 1,
+        "observed": 0
+      },
+      "reason": "partial extraction",
+      "severity": "MEDIUM",
+      "source": "Windows Timeline"
+    },
+    {
+      "impact": "1 expected units were not observed",
+      "metadata": {
+        "expected": 1,
+        "observed": 0
+      },
+      "reason": "partial extraction",
+      "severity": "MEDIUM",
+      "source": "USB Artifacts"
+    },
+    {
+      "impact": "1 expected units were not observed",
+      "metadata": {
+        "expected": 1,
+        "observed": 0
+      },
+      "reason": "partial extraction",
+      "severity": "MEDIUM",
+      "source": "Timeline"
+    }
+  ],
+  "confidence_penalty": 1.0,
+  "coverage_report": {
+    "analysis_gaps": [
+      {
+        "impact": "1 expected units were not observed",
+        "metadata": {
+          "expected": 1,
+          "observed": 0
+        },
+        "reason": "partial extraction",
+        "severity": "MEDIUM",
+        "source": "EVTX"
+      },
+      {
+        "impact": "1 expected units were not observed",
+        "metadata": {
+          "expected": 1,
+          "observed": 0
+        },
+        "reason": "partial extraction",
+        "severity": "MEDIUM",
+        "source": "Registry"
+      },
+      {
+        "impact": "1 expected units were not observed",
+        "metadata": {
+          "expected": 1,
+          "observed": 0
+        },
+        "reason": "partial extraction",
+        "severity": "MEDIUM",
+        "source": "SRUM"
+      },
+      {
+        "impact": "1 expected units were not observed",
+        "metadata": {
+          "expected": 1,
+          "observed": 0
+        },
+        "reason": "partial extraction",
+        "severity": "MEDIUM",
+        "source": "Windows Timeline"
+      },
+      {
+        "impact": "1 expected units were not observed",
+        "metadata": {
+          "expected": 1,
+          "observed": 0
+        },
+        "reason": "partial extraction",
+        "severity": "MEDIUM",
+        "source": "USB Artifacts"
+      },
+      {
+        "impact": "1 expected units were not observed",
+        "metadata": {
+          "expected": 1,
+          "observed": 0
+        },
+        "reason": "partial extraction",
+        "severity": "MEDIUM",
+        "source": "Timeline"
+      }
+    ],
+    "overall_case_coverage": 0.3333333333333333,
+    "per_artifact": {
+      "Disk Image": {
+        "analysis_gaps": [],
+        "artifact_type": "Disk Image",
+        "coverage": 1.0,
+        "expected": 1,
+        "missing_sources": [],
+        "observed": 1,
+        "warnings": []
+      },
+      "EVTX": {
+        "analysis_gaps": [
+          {
+            "impact": "1 expected units were not observed",
+            "metadata": {
+              "expected": 1,
+              "observed": 0
+            },
+            "reason": "partial extraction",
+            "severity": "MEDIUM",
+            "source": "EVTX"
+          }
+        ],
+        "artifact_type": "EVTX",
+        "coverage": 0.0,
+        "expected": 1,
+        "missing_sources": [],
+        "observed": 0,
+        "warnings": [
+          {
+            "artifact": "EVTX",
+            "confidence_penalty": 0.15,
+            "impact": "processed 0 of 1 expected units",
+            "metadata": {
+              "expected": 1,
+              "processed": 0
+            },
+            "severity": "HIGH",
+            "tool": "EVTX",
+            "warning_type": "PARTIAL_EXTRACTION"
+          },
+          {
+            "artifact": "EVTX",
+            "confidence_penalty": 0.1,
+            "impact": "coverage below expected threshold",
+            "metadata": {
+              "coverage": 0.0
+            },
+            "severity": "MEDIUM",
+            "tool": null,
+            "warning_type": "LOW_COVERAGE"
+          }
+        ]
+      },
+      "Memory": {
+        "analysis_gaps": [],
+        "artifact_type": "Memory",
+        "coverage": 1.0,
+        "expected": 1,
+        "missing_sources": [],
+        "observed": 7089,
+        "warnings": []
+      },
+      "Memory Plugin Coverage": {
+        "analysis_gaps": [],
+        "artifact_type": "Memory Plugin Coverage",
+        "coverage": 1.0,
+        "expected": 6,
+        "missing_sources": [],
+        "observed": 6,
+        "warnings": []
+      },
+      "Registry": {
+        "analysis_gaps": [
+          {
+            "impact": "1 expected units were not observed",
+            "metadata": {
+              "expected": 1,
+              "observed": 0
+            },
+            "reason": "partial extraction",
+            "severity": "MEDIUM",
+            "source": "Registry"
+          }
+        ],
+        "artifact_type": "Registry",
+        "coverage": 0.0,
+        "expected": 1,
+        "missing_sources": [],
+        "observed": 0,
+        "warnings": [
+          {
+            "artifact": "Registry",
+            "confidence_penalty": 0.15,
+            "impact": "processed 0 of 1 expected units",
+            "metadata": {
+              "expected": 1,
+              "processed": 0
+            },
+            "severity": "HIGH",
+            "tool": "Registry",
+            "warning_type": "PARTIAL_EXTRACTION"
+          },
+          {
+            "artifact": "Registry",
+            "confidence_penalty": 0.1,
+            "impact": "coverage below expected threshold",
+            "metadata": {
+              "coverage": 0.0
+            },
+            "severity": "MEDIUM",
+            "tool": null,
+            "warning_type": "LOW_COVERAGE"
+          }
+        ]
+      },
+      "SRUM": {
+        "analysis_gaps": [
+          {
+            "impact": "1 expected units were not observed",
+            "metadata": {
+              "expected": 1,
+              "observed": 0
+            },
+            "reason": "partial extraction",
+            "severity": "MEDIUM",
+            "source": "SRUM"
+          }
+        ],
+        "artifact_type": "SRUM",
+        "coverage": 0.0,
+        "expected": 1,
+        "missing_sources": [],
+        "observed": 0,
+        "warnings": [
+          {
+            "artifact": "SRUM",
+            "confidence_penalty": 0.15,
+            "impact": "processed 0 of 1 expected units",
+            "metadata": {
+              "expected": 1,
+              "processed": 0
+            },
+            "severity": "HIGH",
+            "tool": "SRUM",
+            "warning_type": "PARTIAL_EXTRACTION"
+          },
+          {
+            "artifact": "SRUM",
+            "confidence_penalty": 0.1,
+            "impact": "coverage below expected threshold",
+            "metadata": {
+              "coverage": 0.0
+            },
+            "severity": "MEDIUM",
+            "tool": null,
+            "warning_type": "LOW_COVERAGE"
+          }
+        ]
+      },
+      "Timeline": {
+        "analysis_gaps": [
+          {
+            "impact": "1 expected units were not observed",
+            "metadata": {
+              "expected": 1,
+              "observed": 0
+            },
+            "reason": "partial extraction",
+            "severity": "MEDIUM",
+            "source": "Timeline"
+          }
+        ],
+        "artifact_type": "Timeline",
+        "coverage": 0.0,
+        "expected": 1,
+        "missing_sources": [],
+        "observed": 0,
+        "warnings": [
+          {
+            "artifact": "Timeline",
+            "confidence_penalty": 0.15,
+            "impact": "processed 0 of 1 expected units",
+            "metadata": {
+              "expected": 1,
+              "processed": 0
+            },
+            "severity": "HIGH",
+            "tool": "Timeline",
+            "warning_type": "PARTIAL_EXTRACTION"
+          },
+          {
+            "artifact": "Timeline",
+            "confidence_penalty": 0.1,
+            "impact": "coverage below expected threshold",
+            "metadata": {
+              "coverage": 0.0
+            },
+            "severity": "MEDIUM",
+            "tool": null,
+            "warning_type": "LOW_COVERAGE"
+          }
+        ]
+      },
+      "USB Artifacts": {
+        "analysis_gaps": [
+          {
+            "impact": "1 expected units were not observed",
+            "metadata": {
+              "expected": 1,
+              "observed": 0
+            },
+            "reason": "partial extraction",
+            "severity": "MEDIUM",
+            "source": "USB Artifacts"
+          }
+        ],
+        "artifact_type": "USB Artifacts",
+        "coverage": 0.0,
+        "expected": 1,
+        "missing_sources": [],
+        "observed": 0,
+        "warnings": [
+          {
+            "artifact": "USB Artifacts",
+            "confidence_penalty": 0.15,
+            "impact": "processed 0 of 1 expected units",
+            "metadata": {
+              "expected": 1,
+              "processed": 0
+            },
+            "severity": "HIGH",
+            "tool": "USB Artifacts",
+            "warning_type": "PARTIAL_EXTRACTION"
+          },
+          {
+            "artifact": "USB Artifacts",
+            "confidence_penalty": 0.1,
+            "impact": "coverage below expected threshold",
+            "metadata": {
+              "coverage": 0.0
+            },
+            "severity": "MEDIUM",
+            "tool": null,
+            "warning_type": "LOW_COVERAGE"
+          }
+        ]
+      },
+      "Windows Timeline": {
+        "analysis_gaps": [
+          {
+            "impact": "1 expected units were not observed",
+            "metadata": {
+              "expected": 1,
+              "observed": 0
+            },
+            "reason": "partial extraction",
+            "severity": "MEDIUM",
+            "source": "Windows Timeline"
+          }
+        ],
+        "artifact_type": "Windows Timeline",
+        "coverage": 0.0,
+        "expected": 1,
+        "missing_sources": [],
+        "observed": 0,
+        "warnings": [
+          {
+            "artifact": "Windows Timeline",
+            "confidence_penalty": 0.15,
+            "impact": "processed 0 of 1 expected units",
+            "metadata": {
+              "expected": 1,
+              "processed": 0
+            },
+            "severity": "HIGH",
+            "tool": "Windows Timeline",
+            "warning_type": "PARTIAL_EXTRACTION"
+          },
+          {
+            "artifact": "Windows Timeline",
+            "confidence_penalty": 0.1,
+            "impact": "coverage below expected threshold",
+            "metadata": {
+              "coverage": 0.0
+            },
+            "severity": "MEDIUM",
+            "tool": null,
+            "warning_type": "LOW_COVERAGE"
+          }
+        ]
+      }
+    },
+    "warnings": [
+      {
+        "artifact": "EVTX",
+        "confidence_penalty": 0.15,
+        "impact": "processed 0 of 1 expected units",
+        "metadata": {
+          "expected": 1,
+          "processed": 0
+        },
+        "severity": "HIGH",
+        "tool": "EVTX",
+        "warning_type": "PARTIAL_EXTRACTION"
+      },
+      {
+        "artifact": "EVTX",
+        "confidence_penalty": 0.1,
+        "impact": "coverage below expected threshold",
+        "metadata": {
+          "coverage": 0.0
+        },
+        "severity": "MEDIUM",
+        "tool": null,
+        "warning_type": "LOW_COVERAGE"
+      },
+      {
+        "artifact": "Registry",
+        "confidence_penalty": 0.15,
+        "impact": "processed 0 of 1 expected units",
+        "metadata": {
+          "expected": 1,
+          "processed": 0
+        },
+        "severity": "HIGH",
+        "tool": "Registry",
+        "warning_type": "PARTIAL_EXTRACTION"
+      },
+      {
+        "artifact": "Registry",
+        "confidence_penalty": 0.1,
+        "impact": "coverage below expected threshold",
+        "metadata": {
+          "coverage": 0.0
+        },
+        "severity": "MEDIUM",
+        "tool": null,
+        "warning_type": "LOW_COVERAGE"
+      },
+      {
+        "artifact": "SRUM",
+        "confidence_penalty": 0.15,
+        "impact": "processed 0 of 1 expected units",
+        "metadata": {
+          "expected": 1,
+          "processed": 0
+        },
+        "severity": "HIGH",
+        "tool": "SRUM",
+        "warning_type": "PARTIAL_EXTRACTION"
+      },
+      {
+        "artifact": "SRUM",
+        "confidence_penalty": 0.1,
+        "impact": "coverage below expected threshold",
+        "metadata": {
+          "coverage": 0.0
+        },
+        "severity": "MEDIUM",
+        "tool": null,
+        "warning_type": "LOW_COVERAGE"
+      },
+      {
+        "artifact": "Windows Timeline",
+        "confidence_penalty": 0.15,
+        "impact": "processed 0 of 1 expected units",
+        "metadata": {
+          "expected": 1,
+          "processed": 0
+        },
+        "severity": "HIGH",
+        "tool": "Windows Timeline",
+        "warning_type": "PARTIAL_EXTRACTION"
+      },
+      {
+        "artifact": "Windows Timeline",
+        "confidence_penalty": 0.1,
+        "impact": "coverage below expected threshold",
+        "metadata": {
+          "coverage": 0.0
+        },
+        "severity": "MEDIUM",
+        "tool": null,
+        "warning_type": "LOW_COVERAGE"
+      },
+      {
+        "artifact": "USB Artifacts",
+        "confidence_penalty": 0.15,
+        "impact": "processed 0 of 1 expected units",
+        "metadata": {
+          "expected": 1,
+          "processed": 0
+        },
+        "severity": "HIGH",
+        "tool": "USB Artifacts",
+        "warning_type": "PARTIAL_EXTRACTION"
+      },
+      {
+        "artifact": "USB Artifacts",
+        "confidence_penalty": 0.1,
+        "impact": "coverage below expected threshold",
+        "metadata": {
+          "coverage": 0.0
+        },
+        "severity": "MEDIUM",
+        "tool": null,
+        "warning_type": "LOW_COVERAGE"
+      },
+      {
+        "artifact": "Timeline",
+        "confidence_penalty": 0.15,
+        "impact": "processed 0 of 1 expected units",
+        "metadata": {
+          "expected": 1,
+          "processed": 0
+        },
+        "severity": "HIGH",
+        "tool": "Timeline",
+        "warning_type": "PARTIAL_EXTRACTION"
+      },
+      {
+        "artifact": "Timeline",
+        "confidence_penalty": 0.1,
+        "impact": "coverage below expected threshold",
+        "metadata": {
+          "coverage": 0.0
+        },
+        "severity": "MEDIUM",
+        "tool": null,
+        "warning_type": "LOW_COVERAGE"
+      }
+    ]
+  },
+  "critical_count": 0,
+  "high_count": 8,
+  "warnings": [
+    {
+      "artifact": "rocba-cdrive-e01",
+      "confidence_penalty": 0.0,
+      "impact": "Full log2timeline did not produce a usable PLASO timeline; running bounded Sleuth Kit filesystem triage so accessible disk metadata is still checked. Reason: exit_code=1; primary_output=timelines/rocba-cdrive-e01.plaso; stderr=timelines/rocba-cdrive-e01.log2timeline.stderr.txt",
+      "metadata": {
+        "fallback_tool": "disk_triage",
+        "primary_tool": "timeline"
+      },
+      "severity": "HIGH",
+      "tool": "disk_triage",
+      "warning_type": "DISK_TRIAGE_FALLBACK"
+    },
+    {
+      "artifact": "rocba-memory",
+      "confidence_penalty": 0.0,
+      "impact": "field exceeded 2048 bytes and was truncated",
+      "metadata": {
+        "field": "__children",
+        "max_length": 2048
+      },
+      "severity": "MEDIUM",
+      "tool": null,
+      "warning_type": "FIELD_TRUNCATION"
+    },
+    {
+      "artifact": "rocba-memory",
+      "confidence_penalty": 0.05,
+      "impact": "timestamp could not be parsed reliably",
+      "metadata": {
+        "value": ""
+      },
+      "severity": "MEDIUM",
+      "tool": null,
+      "warning_type": "INVALID_TIMESTAMP"
+    },
+    {
+      "artifact": "rocba-cdrive-e01",
+      "confidence_penalty": 0.15,
+      "impact": "mmls produced no selected partitions; tried raw filesystem fallback",
+      "metadata": {},
+      "severity": "HIGH",
+      "tool": "disk_triage",
+      "warning_type": "DISK_TRIAGE_WARNING"
+    },
+    {
+      "artifact": "rocba-cdrive-e01",
+      "confidence_penalty": 0.05,
+      "impact": "timestamp could not be parsed reliably",
+      "metadata": {
+        "value": ""
+      },
+      "severity": "MEDIUM",
+      "tool": null,
+      "warning_type": "INVALID_TIMESTAMP"
+    },
+    {
+      "artifact": "normalized_batch",
+      "confidence_penalty": 0.0,
+      "impact": "216 normalized source row(s) had missing timestamp values",
+      "metadata": {
+        "malformed_count": 216
+      },
+      "severity": "MEDIUM",
+      "tool": null,
+      "warning_type": "MALFORMED_RECORDS"
+    },
+    {
+      "artifact": "EVTX",
+      "confidence_penalty": 0.15,
+      "impact": "processed 0 of 1 expected units",
+      "metadata": {
+        "expected": 1,
+        "processed": 0
+      },
+      "severity": "HIGH",
+      "tool": "EVTX",
+      "warning_type": "PARTIAL_EXTRACTION"
+    },
+    {
+      "artifact": "EVTX",
+      "confidence_penalty": 0.1,
+      "impact": "coverage below expected threshold",
+      "metadata": {
+        "coverage": 0.0
+      },
+      "severity": "MEDIUM",
+      "tool": null,
+      "warning_type": "LOW_COVERAGE"
+    },
+    {
+      "artifact": "Registry",
+      "confidence_penalty": 0.15,
+      "impact": "processed 0 of 1 expected units",
+      "metadata": {
+        "expected": 1,
+        "processed": 0
+      },
+      "severity": "HIGH",
+      "tool": "Registry",
+      "warning_type": "PARTIAL_EXTRACTION"
+    },
+    {
+      "artifact": "Registry",
+      "confidence_penalty": 0.1,
+      "impact": "coverage below expected threshold",
+      "metadata": {
+        "coverage": 0.0
+      },
+      "severity": "MEDIUM",
+      "tool": null,
+      "warning_type": "LOW_COVERAGE"
+    },
+    {
+      "artifact": "SRUM",
+      "confidence_penalty": 0.15,
+      "impact": "processed 0 of 1 expected units",
+      "metadata": {
+        "expected": 1,
+        "processed": 0
+      },
+      "severity": "HIGH",
+      "tool": "SRUM",
+      "warning_type": "PARTIAL_EXTRACTION"
+    },
+    {
+      "artifact": "SRUM",
+      "confidence_penalty": 0.1,
+      "impact": "coverage below expected threshold",
+      "metadata": {
+        "coverage": 0.0
+      },
+      "severity": "MEDIUM",
+      "tool": null,
+      "warning_type": "LOW_COVERAGE"
+    },
+    {
+      "artifact": "Windows Timeline",
+      "confidence_penalty": 0.15,
+      "impact": "processed 0 of 1 expected units",
+      "metadata": {
+        "expected": 1,
+        "processed": 0
+      },
+      "severity": "HIGH",
+      "tool": "Windows Timeline",
+      "warning_type": "PARTIAL_EXTRACTION"
+    },
+    {
+      "artifact": "Windows Timeline",
+      "confidence_penalty": 0.1,
+      "impact": "coverage below expected threshold",
+      "metadata": {
+        "coverage": 0.0
+      },
+      "severity": "MEDIUM",
+      "tool": null,
+      "warning_type": "LOW_COVERAGE"
+    },
+    {
+      "artifact": "USB Artifacts",
+      "confidence_penalty": 0.15,
+      "impact": "processed 0 of 1 expected units",
+      "metadata": {
+        "expected": 1,
+        "processed": 0
+      },
+      "severity": "HIGH",
+      "tool": "USB Artifacts",
+      "warning_type": "PARTIAL_EXTRACTION"
+    },
+    {
+      "artifact": "USB Artifacts",
+      "confidence_penalty": 0.1,
+      "impact": "coverage below expected threshold",
+      "metadata": {
+        "coverage": 0.0
+      },
+      "severity": "MEDIUM",
+      "tool": null,
+      "warning_type": "LOW_COVERAGE"
+    },
+    {
+      "artifact": "Timeline",
+      "confidence_penalty": 0.15,
+      "impact": "processed 0 of 1 expected units",
+      "metadata": {
+        "expected": 1,
+        "processed": 0
+      },
+      "severity": "HIGH",
+      "tool": "Timeline",
+      "warning_type": "PARTIAL_EXTRACTION"
+    },
+    {
+      "artifact": "Timeline",
+      "confidence_penalty": 0.1,
+      "impact": "coverage below expected threshold",
+      "metadata": {
+        "coverage": 0.0
+      },
+      "severity": "MEDIUM",
+      "tool": null,
+      "warning_type": "LOW_COVERAGE"
+    }
+  ]
+}

@@ -1,0 +1,476 @@
+{
+  "critical_count": 0,
+  "high_count": 9,
+  "records": [
+    {
+      "category": "DISK_TRIAGE_FALLBACK",
+      "evidence_id": "rocba-cdrive-e01",
+      "impact": "Full log2timeline did not produce a usable PLASO timeline; running bounded Sleuth Kit filesystem triage so accessible disk metadata is still checked. Reason: exit_code=1; primary_output=timelines/rocba-cdrive-e01.plaso; stderr=timelines/rocba-cdrive-e01.log2timeline.stderr.txt",
+      "metadata": {
+        "fallback_tool": "disk_triage",
+        "primary_tool": "timeline"
+      },
+      "reason": "disk_triage_fallback",
+      "recommended_action": "Review the affected artifact and document whether the signal can support a claim.",
+      "severity": "HIGH",
+      "source": "disk_triage",
+      "status": "NEEDS_REVIEW",
+      "unknown_id": "UNK-7A02DB35EDAF"
+    },
+    {
+      "category": "DISK_TRIAGE_WARNING",
+      "evidence_id": "rocba-cdrive-e01",
+      "impact": "mmls produced no selected partitions; tried raw filesystem fallback",
+      "metadata": {},
+      "reason": "disk_triage_warning",
+      "recommended_action": "Review the affected artifact and document whether the signal can support a claim.",
+      "severity": "HIGH",
+      "source": "disk_triage",
+      "status": "NEEDS_REVIEW",
+      "unknown_id": "UNK-15D02FB34D92"
+    },
+    {
+      "category": "PARSER_DEGRADATION_OR_SIGNAL_LOSS",
+      "evidence_id": null,
+      "impact": "processed 0 of 1 expected units",
+      "metadata": {
+        "artifact": "EVTX",
+        "warning_type": "PARTIAL_EXTRACTION"
+      },
+      "reason": "parser_degradation_or_signal_loss",
+      "recommended_action": "Review supporting evidence, run a narrower typed rerun, or downgrade the claim.",
+      "severity": "HIGH",
+      "source": "case_validation",
+      "status": "NEEDS_REVIEW",
+      "unknown_id": "UNK-6179AAC4C676"
+    },
+    {
+      "category": "PARTIAL_EXTRACTION",
+      "evidence_id": "Timeline",
+      "impact": "processed 0 of 1 expected units",
+      "metadata": {
+        "expected": 1,
+        "processed": 0
+      },
+      "reason": "partial_extraction",
+      "recommended_action": "Run a narrower typed rerun or full-accounting export before making final accuracy claims.",
+      "severity": "HIGH",
+      "source": "Timeline",
+      "status": "NEEDS_REVIEW",
+      "unknown_id": "UNK-1A9DC5BF2B39"
+    },
+    {
+      "category": "PARTIAL_EXTRACTION",
+      "evidence_id": "SRUM",
+      "impact": "processed 0 of 1 expected units",
+      "metadata": {
+        "expected": 1,
+        "processed": 0
+      },
+      "reason": "partial_extraction",
+      "recommended_action": "Run a narrower typed rerun or full-accounting export before making final accuracy claims.",
+      "severity": "HIGH",
+      "source": "SRUM",
+      "status": "NEEDS_REVIEW",
+      "unknown_id": "UNK-5A9A284ED2F3"
+    },
+    {
+      "category": "PARTIAL_EXTRACTION",
+      "evidence_id": "USB Artifacts",
+      "impact": "processed 0 of 1 expected units",
+      "metadata": {
+        "expected": 1,
+        "processed": 0
+      },
+      "reason": "partial_extraction",
+      "recommended_action": "Run a narrower typed rerun or full-accounting export before making final accuracy claims.",
+      "severity": "HIGH",
+      "source": "USB Artifacts",
+      "status": "NEEDS_REVIEW",
+      "unknown_id": "UNK-77B7061DF835"
+    },
+    {
+      "category": "PARTIAL_EXTRACTION",
+      "evidence_id": "Windows Timeline",
+      "impact": "processed 0 of 1 expected units",
+      "metadata": {
+        "expected": 1,
+        "processed": 0
+      },
+      "reason": "partial_extraction",
+      "recommended_action": "Run a narrower typed rerun or full-accounting export before making final accuracy claims.",
+      "severity": "HIGH",
+      "source": "Windows Timeline",
+      "status": "NEEDS_REVIEW",
+      "unknown_id": "UNK-93E1AB68A421"
+    },
+    {
+      "category": "PARTIAL_EXTRACTION",
+      "evidence_id": "EVTX",
+      "impact": "processed 0 of 1 expected units",
+      "metadata": {
+        "expected": 1,
+        "processed": 0
+      },
+      "reason": "partial_extraction",
+      "recommended_action": "Run a narrower typed rerun or full-accounting export before making final accuracy claims.",
+      "severity": "HIGH",
+      "source": "EVTX",
+      "status": "NEEDS_REVIEW",
+      "unknown_id": "UNK-947DEC2D9CE9"
+    },
+    {
+      "category": "PARTIAL_EXTRACTION",
+      "evidence_id": "Registry",
+      "impact": "processed 0 of 1 expected units",
+      "metadata": {
+        "expected": 1,
+        "processed": 0
+      },
+      "reason": "partial_extraction",
+      "recommended_action": "Run a narrower typed rerun or full-accounting export before making final accuracy claims.",
+      "severity": "HIGH",
+      "source": "Registry",
+      "status": "NEEDS_REVIEW",
+      "unknown_id": "UNK-A86B7A62FE5B"
+    },
+    {
+      "category": "FIELD_TRUNCATION",
+      "evidence_id": "rocba-memory",
+      "impact": "field exceeded 2048 bytes and was truncated",
+      "metadata": {
+        "field": "__children",
+        "max_length": 2048
+      },
+      "reason": "field_truncation",
+      "recommended_action": "Review the affected artifact and document whether the signal can support a claim.",
+      "severity": "MEDIUM",
+      "source": "rocba-memory",
+      "status": "NEEDS_REVIEW",
+      "unknown_id": "UNK-4BB3B797B64F"
+    },
+    {
+      "category": "INVALID_TIMESTAMP",
+      "evidence_id": "rocba-memory",
+      "impact": "timestamp could not be parsed reliably",
+      "metadata": {
+        "value": ""
+      },
+      "reason": "invalid_timestamp",
+      "recommended_action": "Review the affected artifact and document whether the signal can support a claim.",
+      "severity": "MEDIUM",
+      "source": "rocba-memory",
+      "status": "NEEDS_REVIEW",
+      "unknown_id": "UNK-B20E6D14A1BD"
+    },
+    {
+      "category": "INVALID_TIMESTAMP",
+      "evidence_id": "rocba-cdrive-e01",
+      "impact": "timestamp could not be parsed reliably",
+      "metadata": {
+        "value": ""
+      },
+      "reason": "invalid_timestamp",
+      "recommended_action": "Review the affected artifact and document whether the signal can support a claim.",
+      "severity": "MEDIUM",
+      "source": "rocba-cdrive-e01",
+      "status": "NEEDS_REVIEW",
+      "unknown_id": "UNK-EC733EBD084A"
+    },
+    {
+      "category": "LOW_COVERAGE",
+      "evidence_id": "USB Artifacts",
+      "impact": "coverage below expected threshold",
+      "metadata": {
+        "coverage": 0.0
+      },
+      "reason": "low_coverage",
+      "recommended_action": "Acquire the missing artifact or document the scope boundary explicitly.",
+      "severity": "MEDIUM",
+      "source": "USB Artifacts",
+      "status": "UNKNOWN",
+      "unknown_id": "UNK-108BC04AEED6"
+    },
+    {
+      "category": "LOW_COVERAGE",
+      "evidence_id": "EVTX",
+      "impact": "coverage below expected threshold",
+      "metadata": {
+        "coverage": 0.0
+      },
+      "reason": "low_coverage",
+      "recommended_action": "Acquire the missing artifact or document the scope boundary explicitly.",
+      "severity": "MEDIUM",
+      "source": "EVTX",
+      "status": "UNKNOWN",
+      "unknown_id": "UNK-14DB7E0A9817"
+    },
+    {
+      "category": "LOW_COVERAGE",
+      "evidence_id": "Windows Timeline",
+      "impact": "coverage below expected threshold",
+      "metadata": {
+        "coverage": 0.0
+      },
+      "reason": "low_coverage",
+      "recommended_action": "Acquire the missing artifact or document the scope boundary explicitly.",
+      "severity": "MEDIUM",
+      "source": "Windows Timeline",
+      "status": "UNKNOWN",
+      "unknown_id": "UNK-213836782EC4"
+    },
+    {
+      "category": "LOW_COVERAGE",
+      "evidence_id": "Registry",
+      "impact": "coverage below expected threshold",
+      "metadata": {
+        "coverage": 0.0
+      },
+      "reason": "low_coverage",
+      "recommended_action": "Acquire the missing artifact or document the scope boundary explicitly.",
+      "severity": "MEDIUM",
+      "source": "Registry",
+      "status": "UNKNOWN",
+      "unknown_id": "UNK-42F75A1867BB"
+    },
+    {
+      "category": "LOW_COVERAGE",
+      "evidence_id": "Timeline",
+      "impact": "coverage below expected threshold",
+      "metadata": {
+        "coverage": 0.0
+      },
+      "reason": "low_coverage",
+      "recommended_action": "Acquire the missing artifact or document the scope boundary explicitly.",
+      "severity": "MEDIUM",
+      "source": "Timeline",
+      "status": "UNKNOWN",
+      "unknown_id": "UNK-6CBC51AA511B"
+    },
+    {
+      "category": "LOW_COVERAGE",
+      "evidence_id": "SRUM",
+      "impact": "coverage below expected threshold",
+      "metadata": {
+        "coverage": 0.0
+      },
+      "reason": "low_coverage",
+      "recommended_action": "Acquire the missing artifact or document the scope boundary explicitly.",
+      "severity": "MEDIUM",
+      "source": "SRUM",
+      "status": "UNKNOWN",
+      "unknown_id": "UNK-BB401E6D97B4"
+    },
+    {
+      "category": "MALFORMED_RECORDS",
+      "evidence_id": "normalized_batch",
+      "impact": "216 normalized source row(s) had missing timestamp values",
+      "metadata": {
+        "malformed_count": 216
+      },
+      "reason": "malformed_records",
+      "recommended_action": "Review the affected artifact and document whether the signal can support a claim.",
+      "severity": "MEDIUM",
+      "source": "normalized_batch",
+      "status": "NEEDS_REVIEW",
+      "unknown_id": "UNK-EF663118A460"
+    },
+    {
+      "category": "MISSING_EVIDENCE",
+      "evidence_id": null,
+      "impact": "1 expected units were not observed",
+      "metadata": {
+        "reason": "partial extraction",
+        "source": "EVTX"
+      },
+      "reason": "missing_evidence",
+      "recommended_action": "Review supporting evidence, run a narrower typed rerun, or downgrade the claim.",
+      "severity": "MEDIUM",
+      "source": "case_validation",
+      "status": "NEEDS_REVIEW",
+      "unknown_id": "UNK-1D2D520E77DE"
+    },
+    {
+      "category": "coverage_gap",
+      "evidence_id": null,
+      "impact": "1 expected units were not observed",
+      "metadata": {
+        "expected": 1,
+        "observed": 0
+      },
+      "reason": "partial extraction",
+      "recommended_action": "Acquire or route the missing source, then rerun the relevant typed tool.",
+      "severity": "MEDIUM",
+      "source": "Registry",
+      "status": "UNKNOWN",
+      "unknown_id": "UNK-13764AA0D775"
+    },
+    {
+      "category": "coverage_gap",
+      "evidence_id": null,
+      "impact": "1 expected units were not observed",
+      "metadata": {
+        "expected": 1,
+        "observed": 0
+      },
+      "reason": "partial extraction",
+      "recommended_action": "Acquire or route the missing source, then rerun the relevant typed tool.",
+      "severity": "MEDIUM",
+      "source": "Windows Timeline",
+      "status": "UNKNOWN",
+      "unknown_id": "UNK-255A65223AB7"
+    },
+    {
+      "category": "coverage_gap",
+      "evidence_id": null,
+      "impact": "1 expected units were not observed",
+      "metadata": {
+        "expected": 1,
+        "observed": 0
+      },
+      "reason": "partial extraction",
+      "recommended_action": "Acquire or route the missing source, then rerun the relevant typed tool.",
+      "severity": "MEDIUM",
+      "source": "EVTX",
+      "status": "UNKNOWN",
+      "unknown_id": "UNK-7B7F96FBF9B3"
+    },
+    {
+      "category": "coverage_gap",
+      "evidence_id": null,
+      "impact": "1 expected units were not observed",
+      "metadata": {
+        "expected": 1,
+        "observed": 0
+      },
+      "reason": "partial extraction",
+      "recommended_action": "Acquire or route the missing source, then rerun the relevant typed tool.",
+      "severity": "MEDIUM",
+      "source": "USB Artifacts",
+      "status": "UNKNOWN",
+      "unknown_id": "UNK-891A610F6EEA"
+    },
+    {
+      "category": "coverage_gap",
+      "evidence_id": null,
+      "impact": "1 expected units were not observed",
+      "metadata": {
+        "expected": 1,
+        "observed": 0
+      },
+      "reason": "partial extraction",
+      "recommended_action": "Acquire or route the missing source, then rerun the relevant typed tool.",
+      "severity": "MEDIUM",
+      "source": "SRUM",
+      "status": "UNKNOWN",
+      "unknown_id": "UNK-A2C43ED76525"
+    },
+    {
+      "category": "coverage_gap",
+      "evidence_id": null,
+      "impact": "1 expected units were not observed",
+      "metadata": {
+        "expected": 1,
+        "observed": 0
+      },
+      "reason": "partial extraction",
+      "recommended_action": "Acquire or route the missing source, then rerun the relevant typed tool.",
+      "severity": "MEDIUM",
+      "source": "Timeline",
+      "status": "UNKNOWN",
+      "unknown_id": "UNK-EE3A65CB23F4"
+    },
+    {
+      "category": "signal_gap",
+      "evidence_id": null,
+      "impact": "1 expected units were not observed",
+      "metadata": {
+        "expected": 1,
+        "observed": 0
+      },
+      "reason": "partial extraction",
+      "recommended_action": "Acquire or route the missing source, then rerun the relevant typed tool.",
+      "severity": "MEDIUM",
+      "source": "Windows Timeline",
+      "status": "UNKNOWN",
+      "unknown_id": "UNK-299E4FCFD342"
+    },
+    {
+      "category": "signal_gap",
+      "evidence_id": null,
+      "impact": "1 expected units were not observed",
+      "metadata": {
+        "expected": 1,
+        "observed": 0
+      },
+      "reason": "partial extraction",
+      "recommended_action": "Acquire or route the missing source, then rerun the relevant typed tool.",
+      "severity": "MEDIUM",
+      "source": "SRUM",
+      "status": "UNKNOWN",
+      "unknown_id": "UNK-3EFBF07CF774"
+    },
+    {
+      "category": "signal_gap",
+      "evidence_id": null,
+      "impact": "1 expected units were not observed",
+      "metadata": {
+        "expected": 1,
+        "observed": 0
+      },
+      "reason": "partial extraction",
+      "recommended_action": "Acquire or route the missing source, then rerun the relevant typed tool.",
+      "severity": "MEDIUM",
+      "source": "USB Artifacts",
+      "status": "UNKNOWN",
+      "unknown_id": "UNK-4DBDAAFC4D2D"
+    },
+    {
+      "category": "signal_gap",
+      "evidence_id": null,
+      "impact": "1 expected units were not observed",
+      "metadata": {
+        "expected": 1,
+        "observed": 0
+      },
+      "reason": "partial extraction",
+      "recommended_action": "Acquire or route the missing source, then rerun the relevant typed tool.",
+      "severity": "MEDIUM",
+      "source": "EVTX",
+      "status": "UNKNOWN",
+      "unknown_id": "UNK-B56847B93599"
+    },
+    {
+      "category": "signal_gap",
+      "evidence_id": null,
+      "impact": "1 expected units were not observed",
+      "metadata": {
+        "expected": 1,
+        "observed": 0
+      },
+      "reason": "partial extraction",
+      "recommended_action": "Acquire or route the missing source, then rerun the relevant typed tool.",
+      "severity": "MEDIUM",
+      "source": "Registry",
+      "status": "UNKNOWN",
+      "unknown_id": "UNK-CE072D3F8D91"
+    },
+    {
+      "category": "signal_gap",
+      "evidence_id": null,
+      "impact": "1 expected units were not observed",
+      "metadata": {
+        "expected": 1,
+        "observed": 0
+      },
+      "reason": "partial extraction",
+      "recommended_action": "Acquire or route the missing source, then rerun the relevant typed tool.",
+      "severity": "MEDIUM",
+      "source": "Timeline",
+      "status": "UNKNOWN",
+      "unknown_id": "UNK-FF235A5EC6D2"
+    }
+  ],
+  "schema_version": "unknowns.v1",
+  "unknown_count": 32
+}

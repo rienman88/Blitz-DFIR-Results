@@ -1,0 +1,152 @@
+{
+  "confidence_threshold": 0.5,
+  "contradiction_count": 0,
+  "issues": [
+    {
+      "event_ids": [],
+      "finding_id": null,
+      "issue_id": "ISSUE-6179AAC4C676",
+      "issue_type": "PARSER_DEGRADATION_OR_SIGNAL_LOSS",
+      "message": "processed 0 of 1 expected units",
+      "metadata": {
+        "artifact": "EVTX",
+        "warning_type": "PARTIAL_EXTRACTION"
+      },
+      "severity": "HIGH"
+    },
+    {
+      "event_ids": [],
+      "finding_id": null,
+      "issue_id": "ISSUE-6179AAC4C676",
+      "issue_type": "PARSER_DEGRADATION_OR_SIGNAL_LOSS",
+      "message": "processed 0 of 1 expected units",
+      "metadata": {
+        "artifact": "Registry",
+        "warning_type": "PARTIAL_EXTRACTION"
+      },
+      "severity": "HIGH"
+    },
+    {
+      "event_ids": [],
+      "finding_id": null,
+      "issue_id": "ISSUE-6179AAC4C676",
+      "issue_type": "PARSER_DEGRADATION_OR_SIGNAL_LOSS",
+      "message": "processed 0 of 1 expected units",
+      "metadata": {
+        "artifact": "SRUM",
+        "warning_type": "PARTIAL_EXTRACTION"
+      },
+      "severity": "HIGH"
+    },
+    {
+      "event_ids": [],
+      "finding_id": null,
+      "issue_id": "ISSUE-6179AAC4C676",
+      "issue_type": "PARSER_DEGRADATION_OR_SIGNAL_LOSS",
+      "message": "processed 0 of 1 expected units",
+      "metadata": {
+        "artifact": "Windows Timeline",
+        "warning_type": "PARTIAL_EXTRACTION"
+      },
+      "severity": "HIGH"
+    },
+    {
+      "event_ids": [],
+      "finding_id": null,
+      "issue_id": "ISSUE-6179AAC4C676",
+      "issue_type": "PARSER_DEGRADATION_OR_SIGNAL_LOSS",
+      "message": "processed 0 of 1 expected units",
+      "metadata": {
+        "artifact": "USB Artifacts",
+        "warning_type": "PARTIAL_EXTRACTION"
+      },
+      "severity": "HIGH"
+    },
+    {
+      "event_ids": [],
+      "finding_id": null,
+      "issue_id": "ISSUE-6179AAC4C676",
+      "issue_type": "PARSER_DEGRADATION_OR_SIGNAL_LOSS",
+      "message": "processed 0 of 1 expected units",
+      "metadata": {
+        "artifact": "Timeline",
+        "warning_type": "PARTIAL_EXTRACTION"
+      },
+      "severity": "HIGH"
+    },
+    {
+      "event_ids": [],
+      "finding_id": null,
+      "issue_id": "ISSUE-1D2D520E77DE",
+      "issue_type": "MISSING_EVIDENCE",
+      "message": "1 expected units were not observed",
+      "metadata": {
+        "reason": "partial extraction",
+        "source": "EVTX"
+      },
+      "severity": "MEDIUM"
+    },
+    {
+      "event_ids": [],
+      "finding_id": null,
+      "issue_id": "ISSUE-1D2D520E77DE",
+      "issue_type": "MISSING_EVIDENCE",
+      "message": "1 expected units were not observed",
+      "metadata": {
+        "reason": "partial extraction",
+        "source": "Registry"
+      },
+      "severity": "MEDIUM"
+    },
+    {
+      "event_ids": [],
+      "finding_id": null,
+      "issue_id": "ISSUE-1D2D520E77DE",
+      "issue_type": "MISSING_EVIDENCE",
+      "message": "1 expected units were not observed",
+      "metadata": {
+        "reason": "partial extraction",
+        "source": "SRUM"
+      },
+      "severity": "MEDIUM"
+    },
+    {
+      "event_ids": [],
+      "finding_id": null,
+      "issue_id": "ISSUE-1D2D520E77DE",
+      "issue_type": "MISSING_EVIDENCE",
+      "message": "1 expected units were not observed",
+      "metadata": {
+        "reason": "partial extraction",
+        "source": "Windows Timeline"
+      },
+      "severity": "MEDIUM"
+    },
+    {
+      "event_ids": [],
+      "finding_id": null,
+      "issue_id": "ISSUE-1D2D520E77DE",
+      "issue_type": "MISSING_EVIDENCE",
+      "message": "1 expected units were not observed",
+      "metadata": {
+        "reason": "partial extraction",
+        "source": "USB Artifacts"
+      },
+      "severity": "MEDIUM"
+    },
+    {
+      "event_ids": [],
+      "finding_id": null,
+      "issue_id": "ISSUE-1D2D520E77DE",
+      "issue_type": "MISSING_EVIDENCE",
+      "message": "1 expected units were not observed",
+      "metadata": {
+        "reason": "partial extraction",
+        "source": "Timeline"
+      },
+      "severity": "MEDIUM"
+    }
+  ],
+  "parser_integrity_ok": false,
+  "passed": false
+}
